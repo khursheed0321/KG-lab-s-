@@ -1,0 +1,10 @@
+# ==================================
+# KHURSHEED GALKALA
+# robots.txt
+# ==================================
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://khursheedgalkala.vercel.app/sitemap.xml

@@ -1,0 +1,164 @@
+/* ===========================
+   KHURSHEED GALKALA
+   Cyber Theme
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#050505 !important;
+    border-bottom:2px solid #00ff66;
+}
+
+.navbar-brand{
+    color:#00ff66 !important;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.nav-link{
+    color:#ffffff !important;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#00ff66 !important;
+}
+
+/* Hero */
+
+#home{
+    background:linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.90));
+    min-height:100vh;
+}
+
+#home h1{
+    color:#00ff66;
+    text-shadow:0 0 20px #00ff66;
+}
+
+#home p{
+    color:#ddd;
+}
+
+/* Buttons */
+
+.btn-success{
+    background:#00cc55;
+    border:none;
+}
+
+.btn-success:hover{
+    background:#00ff66;
+    color:#000;
+}
+
+/* Sections */
+
+section{
+    padding:80px 0;
+}
+
+h2{
+    color:#00ff66;
+    margin-bottom:40px;
+    text-align:center;
+}
+
+/* Cards */
+
+.card{
+    background:#111;
+    border:1px solid #00ff66;
+    transition:.35s;
+    color:#fff;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px #00ff66;
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+/* Form */
+
+.form-control{
+    background:#111;
+    color:#fff;
+    border:1px solid #00ff66;
+}
+
+.form-control:focus{
+    background:#111;
+    color:#fff;
+    border-color:#00ff66;
+    box-shadow:0 0 10px #00ff66;
+}
+
+/* Footer */
+
+footer{
+    border-top:2px solid #00ff66;
+    text-align:center;
+}
+
+footer h4{
+    color:#00ff66;
+}
+
+/* Animation */
+
+@keyframes glow{
+
+    0%{
+        text-shadow:0 0 5px #00ff66;
+    }
+
+    50%{
+        text-shadow:0 0 25px #00ff66;
+    }
+
+    100%{
+        text-shadow:0 0 5px #00ff66;
+    }
+
+}
+
+.display-3{
+    animation:glow 2s infinite;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    #home{
+        text-align:center;
+    }
+
+    #home h1{
+        font-size:2.5rem;
+    }
+
+    .navbar-brand{
+        font-size:18px;
+    }
+
+}
